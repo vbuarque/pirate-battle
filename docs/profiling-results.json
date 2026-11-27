@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-27T17:33:03.073Z",
+  "machine": {
+    "cpu": "AMD Ryzen 5 5500                               ",
+    "cores": 12,
+    "memoryGb": 17,
+    "platform": "win32 10.0.26300"
+  },
+  "browser": "Chromium 159.0.8154.6 (headed)",
+  "viewport": "1920x1080",
+  "match": {
+    "sessionSeconds": 180,
+    "spawnIntervalSeconds": 3,
+    "seed": 1,
+    "endReason": "time_up",
+    "playedSeconds": 180
+  },
+  "frames": {
+    "frames": 14400,
+    "averageFps": 165,
+    "p95FrameMs": 6.1,
+    "maxEntities": 16
+  },
+  "heapMbAfterEachCycle": [
+    3.5,
+    7.1,
+    7.4,
+    7.6,
+    7.7,
+    7.9
+  ]
+}
