@@ -6,7 +6,7 @@ export const SCENARIOS = {
   "many-pages": "Many pages: extra fixture players",
   slow: "Slow: every response takes about 3 seconds",
   "variable-latency":
-    "Variabel latency: 0.1 to 3 s, responses can arrive out of order",
+    "Variable latency: 0.1 to 3 s, responses can arrive out of order",
   "out-of-order": "Out of order: page 1 answers last",
   timeout: "Timeout: requests never answer",
   "network-error": "Network error on every request",
@@ -34,6 +34,6 @@ export function setScenario(id: ScenarioId): void {
 }
 
 export function applyScenarioFromUrl(): void {
-  const fromUrl = new URLSearchParams(window.location.search).get("Scenario");
+  const fromUrl = new URLSearchParams(window.location.search).get("scenario");
   if (isScenario(fromUrl)) setScenario(fromUrl);
 }
